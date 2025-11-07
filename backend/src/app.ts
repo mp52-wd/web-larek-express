@@ -7,10 +7,9 @@ import productRoutes from './routes/products';
 import orderRoutes from './routes/orders';
 import { requestLogger, errorLogger } from './middlewares/logger';
 import errorHandler from './middlewares/errorHandler';
+import { DB_ADDRESS, PORT } from './config';
 
 const app = express();
-const PORT = 3000;
-const DB_ADDRESS = 'mongodb://127.0.0.1:27017/weblarek';
 
 app.use(requestLogger);
 app.use(cors());
