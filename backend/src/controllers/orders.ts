@@ -2,7 +2,7 @@ import { Request, Response, NextFunction } from 'express';
 import { faker } from '@faker-js/faker';
 import Product from '../models/product';
 
-export const createOrder = (req: Request, res: Response, next: NextFunction) => {
+const createOrder = (req: Request, res: Response, next: NextFunction) => {
   const {
     items, total, payment, email, phone, address,
   } = req.body;
@@ -43,3 +43,5 @@ export const createOrder = (req: Request, res: Response, next: NextFunction) => 
 
   return undefined;
 };
+
+export default createOrder;
